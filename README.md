@@ -1,4 +1,4 @@
-# 🛡️ CyberShield AI V2 — AI-Powered Cybersecurity & Digital Safety Platform
+# 🛡️ CyberShield AI — AI-Powered Cybersecurity & Digital Safety Platform
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
